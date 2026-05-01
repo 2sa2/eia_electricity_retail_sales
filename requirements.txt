@@ -1,0 +1,9 @@
+dbt-databricks
+click
+databricks-sql-connector
+matplotlib
+seaborn
+ipykernel
+dotenv
+plotly
+nbformat

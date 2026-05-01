@@ -1,0 +1,8 @@
+# models/staging/sources.yml
+version: 2
+
+sources:
+  - name: eia
+    schema: default
+    tables:
+      - name: eia_electricity_retail_sales
