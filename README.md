@@ -9,7 +9,7 @@ EIA REST API -> Databricks (Delta Table) -> dbt (Staging -> Intermediate -> Mart
 
 ## Key Findings
 
-- **Residential prices have nearly doubled since 2001** - a 97.77% increase, 
+- **Prices have nearly doubled since 2001** - a 97.77% increase, 
   outpacing commercial and industrial sectors significantly
 - **Geography determines your bill** - Hawaii averages 30.53¢/kWh vs. North 
   Dakota at 6.97¢/kWh, nearly a 4x spread
